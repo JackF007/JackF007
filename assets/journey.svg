@@ -51,7 +51,7 @@
 <text class="mono" x="128" y="143" font-size="15" xml:space="preserve"><tspan fill="#e3b341">2026</tspan>  <tspan fill="#bc8cff" font-weight="700">dvns #768       </tspan> <tspan fill="#c9d1d9">open-source contribution · Italian Builders · merged</tspan></text></g>
 <g class="row" style="--l:2.20s">
 <circle cx="54" cy="164" r="5.6" fill="#3fb950" stroke="#0d1117" stroke-width="2"/>
-<text class="mono" x="128" y="169" font-size="15" xml:space="preserve"><tspan fill="#e3b341">2026</tspan>  <tspan fill="#3fb950" font-weight="700">registered      </tspan> <tspan fill="#e6edf3">closed after six years · ~50 events served</tspan></text></g>
+<text class="mono" x="128" y="169" font-size="15" xml:space="preserve"><tspan fill="#e3b341">2026</tspan>  <tspan fill="#3fb950" font-weight="700">registered      </tspan> <tspan fill="#e6edf3">closed after six years · ~50 events · ~€500k paid</tspan></text></g>
 <g class="row" style="--l:2.03s">
 <circle cx="98" cy="190" r="5.6" fill="#bc8cff" stroke="#0d1117" stroke-width="2"/>
 <text class="mono" x="128" y="195" font-size="15" xml:space="preserve"><tspan fill="#e3b341">2025</tspan>  <tspan fill="#bc8cff" font-weight="700">tabello         </tspan> <tspan fill="#c9d1d9">my open-source tabs app · public beta</tspan></text></g>
@@ -63,13 +63,13 @@
 <text class="mono" x="128" y="247" font-size="15" xml:space="preserve"><tspan fill="#e3b341">2024</tspan>  <tspan fill="#58a6ff" font-weight="700">denunciaonline  </tspan> <tspan fill="#c9d1d9">back-end: APIs, webhooks, Slack &amp; Calendly</tspan></text></g>
 <g class="row" style="--l:1.52s">
 <circle cx="76" cy="268" r="5.6" fill="#58a6ff" stroke="#0d1117" stroke-width="2"/>
-<text class="mono" x="128" y="273" font-size="15" xml:space="preserve"><tspan fill="#e3b341">2022</tspan>  <tspan fill="#58a6ff" font-weight="700">apl-system      </tspan> <tspan fill="#c9d1d9">CRM from scratch · REST APIs · VMware ESXi</tspan></text></g>
+<text class="mono" x="128" y="273" font-size="15" xml:space="preserve"><tspan fill="#e3b341">2022</tspan>  <tspan fill="#58a6ff" font-weight="700">apl-system      </tspan> <tspan fill="#c9d1d9">CRM from scratch · REST APIs · ~15 ESXi VMs</tspan></text></g>
 <g class="row" style="--l:1.35s">
 <circle cx="76" cy="294" r="5.6" fill="#58a6ff" stroke="#0d1117" stroke-width="2"/>
-<text class="mono" x="128" y="299" font-size="15" xml:space="preserve"><tspan fill="#e3b341">2020</tspan>  <tspan fill="#58a6ff" font-weight="700">labconsulenze   </tspan> <tspan fill="#c9d1d9">print office: data flows, file checks, e-submission</tspan></text></g>
+<text class="mono" x="128" y="299" font-size="15" xml:space="preserve"><tspan fill="#e3b341">2020</tspan>  <tspan fill="#58a6ff" font-weight="700">labconsulenze   </tspan> <tspan fill="#c9d1d9">judicial-docs office: data flows, e-submission</tspan></text></g>
 <g class="row" style="--l:1.18s">
 <circle cx="54" cy="320" r="5.6" fill="#3fb950" stroke="#0d1117" stroke-width="2"/>
-<text class="mono" x="128" y="325" font-size="15" xml:space="preserve"><tspan fill="#e3b341">2020</tspan>  <tspan fill="#3fb950" font-weight="700">registered      </tspan> <tspan fill="#e6edf3">co-founded · Co-founder &amp; CTO</tspan></text></g>
+<text class="mono" x="128" y="325" font-size="15" xml:space="preserve"><tspan fill="#e3b341">2020</tspan>  <tspan fill="#3fb950" font-weight="700">registered      </tspan> <tspan fill="#e6edf3">co-founded as CTO · AWS migration · 3 devs</tspan></text></g>
 <g class="row" style="--l:1.01s">
 <circle cx="54" cy="346" r="5.6" fill="#3fb950" stroke="#0d1117" stroke-width="2"/>
 <text class="mono" x="128" y="351" font-size="15" xml:space="preserve"><tspan fill="#e3b341">2019</tspan>  <tspan fill="#3fb950" font-weight="700">servizi-st      </tspan> <tspan fill="#e6edf3">IT PM &amp; L2 support · CMDBuild · ITIL</tspan></text></g>
