@@ -35,6 +35,7 @@
 const giacomo = {
   role: ["IT Project Manager", "Founder & Engineer"],
   focus: ["digital transformation", "ITSM / ITIL", "cloud & ops"],
+  appliedAI: ["LLMs", "AI agents", "RAG & semantic search", "local models"],
   basedIn: "Paris, France",
   shipping: "software from the idea to production, since 2017",
   previously: "Co-founder & CTO @ Registered",
@@ -44,7 +45,7 @@ const giacomo = {
 } as const;
 ```
 
-I work between the people who ask for software and the people who build it. I co-founded **[Registered](https://registered.store)**, an e-commerce marketplace for sport and performing-arts organizers, and was its CTO all the way to the Culttech accelerator in Vienna; along the way I worked as an independent consultant and IT project manager for SMEs and startups. Today I build generative and agentic AI apps and my own open-source tools, and I contribute to open-source tools and projects maintained by others.
+I work between the people who ask for software and the people who build it. I co-founded **[Registered](https://registered.store)**, an e-commerce marketplace for sport and performing-arts organizers, and was its CTO all the way to the Culttech accelerator in Vienna; along the way I worked as an independent consultant and IT project manager for SMEs and startups. Today I build generative and agentic AI apps (LLM integration, AI agents, RAG, models running locally) and my own open-source tools, and I contribute to open-source tools and projects maintained by others.
 
 > My full CV is a 3D forest you can walk through: **[giacomoferlaino.com](https://www.giacomoferlaino.com/en/)** · or the [classic CV](https://www.giacomoferlaino.com/en/cv)
 
@@ -63,7 +64,7 @@ taBello/   scripta/   giacomoferlaino.com/   demopen/
 
 **📂 [taBello/](https://github.com/JackF007/taBello)** · turn any recording into guitar, bass and ukulele tabs · `[LIVE · BETA]`  
 Creator · 2025 -  
-A free, open-source desktop app I built for my own guitar. It detects the notes with a machine-learning model, isolates the instrument from a band recording (Demucs), reads the frets from the hand in videos (MediaPipe) and writes notation plus tablature with chords, techniques and tempo changes. Playback, loop and slow-down, export to Guitar Pro and MIDI. No account, no upload: it runs entirely offline.  
+A free, open-source desktop app I built for my own guitar, powered by AI models that run locally: no cloud, no account, no data upload. It isolates the instrument from a band recording (Demucs), detects the notes (basic-pitch), follows the hand in videos (MediaPipe) and writes notation plus tablature with chords, techniques and tempo changes. Playback, loop and slow-down, export to Guitar Pro and MIDI.  
 `TypeScript` `React` `Electron` `TensorFlow.js` `ONNX Runtime` `Demucs` `basic-pitch` `MediaPipe` `FFmpeg`  
 [Source code](https://github.com/JackF007/taBello) · GPL-3.0
 
@@ -74,7 +75,7 @@ A free, open-source desktop app I built for my own guitar. It detects the notes 
 
 **📂 scripta/** · agentic AI coaching in your pocket · `[IN PROGRESS]`  
 Concept &amp; development · 2026 -  
-An agentic AI mobile app for personal growth, writing and conversational coaching.  
+An agentic AI mobile app for writing, personal growth and conversational coaching. I designed the agent architecture, integrated LLMs via Groq, containerised the back-end and set up in-app monetisation.  
 `TypeScript` `Python` `Openfang` `Groq` `PostgreSQL` `RevenueCat` `Hetzner` `Cloudflare` `Docker`
 
 </td>
@@ -95,7 +96,7 @@ A narrative CV and portfolio in three languages (EN, FR, IT): a path through a 3
 **📂 demopen/** · public-administration services as a social network · `[NEVER LAUNCHED]`  
 Founder &amp; project manager · 2018  
 A social network to access Italian public administration services, before the official IO app existed: news, investment calls, public competitions by field, downloadable documents and open data. Finished, never reached the market.  
-`Java` `Android` `PHP` `JavaScript` `HTML/CSS` `AWS`  
+`Java` `Android` `PHP` `JavaScript` `AWS`  
 [Android app](https://github.com/JackF007/demOpen_Android) · [Back-end](https://github.com/JackF007/dmeOpen_PHP)
 
 </td>
@@ -155,7 +156,7 @@ $ gh search prs --author=JackF007 --merged
   `Visual FoxPro 9` `SQL Server` `JavaScript` `REST API` `XML` `VMware ESXi` `WordPress`
 - **[DenunciaOnline](https://www.denunciaonline.eu/)** (2024) · back-end developer: APIs, webhooks, Slack and Calendly integrations.  
   `JavaScript` `React` `REST API` `JSON` `Bitbucket`
-- **[Labconsulenze](https://www.labconsulenze.it/)** (2020-2022) · ran the whole office processing judicial documents for municipal police (Highway Code notices): prepared the print and mailing data flows, checked the files and handled the electronic submissions. Also the technical contact for municipal police departments: requirements gathering, technical advice and officer training.  
+- **[Labconsulenze](https://www.labconsulenze.it/)** (2020-2022) · ran the whole office processing and verifying traffic-violation reports (Highway Code) for municipal police: prepared the print and mailing data flows, checked the files and handled the electronic submissions. Also the technical contact for municipal police departments: requirements gathering, technical advice and officer training.  
   `data flows` `file validation` `electronic submission`
 - **Client websites**: [rosaneldeserto.it](https://rosaneldeserto.it/) (Flazio), [boskiebowloskie.com](https://boskiebowloskie.com/) (Webflow).
 
@@ -170,7 +171,7 @@ $ gh search prs --author=JackF007 --merged
 
 - Deployed CMDBuild (open-source CMDB and ITSM platform) for a transport company in South Tyrol: CI modelling, configuration and go-live.
 - Modelled and digitised the ITIL incident, problem and request-fulfilment processes, together with management.
-- Trained the whole support staff on the tool and the new processes; ran daily operations and level-2 escalations.
+- Trained about 20 support staff on the tool and the new processes; ran daily operations and level-2 escalations (about ten tickets a day from go-live).
 
 `CMDBuild` `CMDB` `ITSM` `ITIL`
 
@@ -205,15 +206,17 @@ $ cat ~/backpack.json
   "languages": ["TypeScript", "JavaScript", "PHP", "Python", "Java", "SQL", "PowerShell"],
   "frontend":  ["React", "Vue.js", "Three.js", "Tailwind CSS", "Vite", "HTML/CSS"],
   "backend":   ["Laravel", "Node.js", "Electron", "PostgreSQL", "MySQL", "SQL Server",
-                "Redis", "REST APIs", "webhooks", "Postman"],
-  "ai_ml":     ["TensorFlow.js", "ONNX Runtime", "Demucs", "basic-pitch", "MediaPipe",
-                "Groq", "agentic workflows"],
+                "Redis", "NoSQL", "REST APIs", "webhooks", "application architecture"],
+  "ai":        ["generative & agentic AI", "LLM integration", "RAG", "semantic search",
+                "local models", "Groq", "TensorFlow.js", "ONNX Runtime", "Demucs",
+                "basic-pitch", "MediaPipe"],
   "cloud":     ["AWS", "IAM", "Cloudflare", "Hetzner", "Docker", "CI/CD", "Git"],
   "sysadmin":  ["Linux", "Windows Server", "VMware ESXi", "Active Directory",
                 "Microsoft 365", "Plesk", "systems & networks"],
   "delivery":  ["IT project management", "ITSM / ITIL", "CMDBuild", "Agile",
-                "digital transformation", "L2 support", "Stripe", "RevenueCat"],
-  "craft":     ["application architecture", "data structures & algorithms"],
+                "digital transformation", "requirements & user stories", "L2 support"],
+  "product":   ["product design", "roadmap & prioritisation", "MVP", "e-commerce",
+                "online payments", "subscriptions & in-app", "Stripe", "RevenueCat"],
   "learning":  ["Kubernetes"]
 }
 ```
