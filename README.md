@@ -76,7 +76,7 @@ A free, open-source desktop app I built for my own guitar, powered by AI models 
 **📂 scripta/** · agentic AI coaching in your pocket · `[IN PROGRESS]`  
 Concept &amp; development · 2026 -  
 An agentic AI mobile app for writing, personal growth and conversational coaching. I designed the agent architecture, integrated LLMs via Groq, containerised the back-end and set up in-app monetisation.  
-`TypeScript` `Python` `Openfang` `Groq` `PostgreSQL` `RevenueCat` `Hetzner` `Cloudflare` `Docker`
+`TypeScript` `Python` `Vercel AI SDK` `Groq` `PostgreSQL` `RevenueCat` `Hetzner` `Cloudflare` `Docker`
 
 </td>
 </tr>
